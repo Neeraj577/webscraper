@@ -92,7 +92,7 @@ async function scraper() {
             fs.appendFileSync("horoscopes.json", stringLine);
             // Build email body
             const body =
-                `🔮 ${sign.toUpperCase()} Horoscope — ${date}\n\n` +
+                `🔮 ${sign.toUpperCase()}${date}\n\n` +
                 `${horoscope}\n\n` +
                 `─────────────────────----------------------\n` +
                 `💪 Quote of the day:\n` +
