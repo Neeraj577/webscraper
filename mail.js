@@ -21,6 +21,7 @@ const mailOptions = {
     subject: "Hello from Node.js!",
     text: "It works! You just sent yourself an email using Node.js 🎉",
 };
+const today = new Date().toDateString();
 
 // 3. Send it!
 
@@ -28,7 +29,7 @@ async function sendMail(body, to = YOUR_EMAIL) {
     const mailOptions = {
         from: YOUR_EMAIL,
         to: to, // ← use it here
-        subject: "🔮 Your Daily Horoscope",
+        subject: `🔮 Your Daily Horoscope-${today}`,
         text: body,
     };
     const info = await transporter.sendMail(mailOptions);
